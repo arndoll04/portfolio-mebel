@@ -1,0 +1,786 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow" data-publish>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Мастерская «Фасад» · кухни и шкафы по вашим размерам</title>
+<meta name="description" content="Кухни и шкафы на заказ, Самара: предварительный расчёт по вашим размерам за день, точная смета после замера, фасады показываем вживую, срок изготовления в договоре.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Мастерская «Фасад» · кухни и шкафы по вашим размерам">
+<meta property="og:description" content="Предварительный расчёт за день по вашим размерам, точная смета после замера, фасады вживую, срок изготовления в договоре.">
+<meta property="og:image" content="assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="preload" href="assets/fonts/piazzolla-cyr.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/bg-hero-sinyaya.webp" as="image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect x=%275%27 y=%275%27 width=%2722%27 height=%2722%27 rx=%274%27 fill=%27%23e2007a%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="vibe.css">
+<style>
+  /* ---- шрифты: свои файлы, без Google Fonts ---------------------------- */
+  @font-face { font-family: "Piazzolla"; font-style: normal; font-weight: 500 600; font-display: swap;
+    src: url(assets/fonts/piazzolla-cyr.woff2) format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+  @font-face { font-family: "Piazzolla"; font-style: normal; font-weight: 500 600; font-display: swap;
+    src: url(assets/fonts/piazzolla-lat.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2212; }
+  @font-face { font-family: "Piazzolla"; font-style: italic; font-weight: 500; font-display: swap;
+    src: url(assets/fonts/piazzolla-italic-cyr.woff2) format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+  @font-face { font-family: "Piazzolla"; font-style: italic; font-weight: 500; font-display: swap;
+    src: url(assets/fonts/piazzolla-italic-lat.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2212; }
+  @font-face { font-family: "Manrope"; font-style: normal; font-weight: 400 600; font-display: swap;
+    src: url(assets/fonts/manrope-cyr.woff2) format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+  @font-face { font-family: "Manrope"; font-style: normal; font-weight: 400 600; font-display: swap;
+    src: url(assets/fonts/manrope-lat.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2212; }
+
+  /* ---- тема: светлый салон, графит, малиновый карандаш замерщика --------
+     малиновый #e2007a – кнопки и размерные линии
+     графит    #3f4045 – первый экран, шапка
+     синий фасад #2e3a50 – тёмные сцены
+     холст #f3f3f4, бумага #ffffff, чернила #26272c */
+  .v-page {
+    --v-canvas: #f3f3f4; --v-surface: #ffffff;
+    --v-ink: #26272c; --v-ink-soft: #5c5d64;
+    --v-accent: #e2007a; --v-accent-ink: #ffffff;
+    --magenta: #e2007a; --magenta-deep: #c4006a; --graphite: #3f4045; --navy: #2e3a50;
+    --v-font-display: "Piazzolla", "Georgia", "Times New Roman", serif;
+    --v-font-text: "Manrope", "Segoe UI", system-ui, sans-serif;
+    --v-shadow-color: 38 39 44;
+    --v-radius: 18px;
+  }
+  .v-page .v-display { font-weight: 600; letter-spacing: -0.015em; }
+  .v-page .v-display--xl { line-height: .98; }
+  .v-page .v-lede { font-weight: 500; }
+  .v-page .v-label { text-transform: none; letter-spacing: 0; font-weight: 600; font-size: var(--v-t-sm); }
+  .v-page [id] { scroll-margin-top: 5rem; }
+  .v-page .v-btn { background: var(--magenta); color: #fff; box-shadow: 0 10px 26px rgb(226 0 122 / .28); }
+  .v-page a.v-btn { color: #fff; }
+  @media (hover: hover) and (pointer: fine) { .v-page .v-btn:hover { background: var(--magenta-deep); box-shadow: 0 14px 32px rgb(226 0 122 / .34); } }
+  .v-page .v-btn:focus-visible, .chip:focus-visible, .sw__btn:focus-visible { outline: 3px solid var(--magenta); outline-offset: 3px; }
+  .v-page .v-grain { opacity: .03; }
+  /* тёмные сцены: свой набор цветов текста, малиновый для мелкого текста светлее */
+  .is-dark { --v-ink: #ffffff; --v-ink-soft: #d6d9e0; --v-accent: #ff86c0; color: var(--v-ink); }
+  .tap { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; }
+  @media (max-width: 760px) { .v-page { --v-t-sm: 1rem; --v-t-xs: 0.8125rem; } }
+
+  /* ---- шапка: белый текст над первым экраном, белая плашка после -------- */
+  .bar { position: fixed; inset: 0 0 auto 0; z-index: 30; display: flex; align-items: center; justify-content: space-between;
+    padding: var(--v-3) var(--v-gutter); gap: var(--v-4); color: #fff;
+    background: linear-gradient(to bottom, rgb(40 41 46 / .7), rgb(40 41 46 / 0));
+    transition: background-color .24s var(--v-ease-out), box-shadow .24s var(--v-ease-out), color .24s var(--v-ease-out); }
+  .bar.is-scrolled { background: #fff; color: var(--v-ink); box-shadow: 0 1px 0 rgb(38 39 44 / .08), 0 8px 24px rgb(38 39 44 / .08); }
+  .bar__mark { font-family: var(--v-font-display); font-weight: 600; font-size: var(--v-t-base); text-decoration: none; display: inline-flex; align-items: center; gap: .55em; min-height: 44px; color: inherit; }
+  .bar__mark i { width: .7em; height: .7em; border-radius: 2px; background: var(--magenta); display: inline-block; transform: rotate(45deg); }
+  .bar__mark { white-space: nowrap; }
+  @media (max-width: 760px) { .bar .v-btn { padding: .7em 1em; font-size: .875rem; } .bar__mark { font-size: .9375rem; gap: .45em; } }
+
+  /* ---- 1. первый экран: синяя кухня, размерные линии малиновым --------- */
+  .hero { background: var(--graphite); }
+  .v-page .hero__img { position: absolute; left: 0; top: -9%; width: 100%; height: 118%; }
+  .v-page .hero__img { object-fit: cover; object-position: 50% 50%; max-width: none; }
+  .hero__veil { position: absolute; inset: 0; z-index: 2; pointer-events: none;
+    background:
+      linear-gradient(90deg, rgb(52 53 58 / .8) 0%, rgb(52 53 58 / .62) 28%, rgb(52 53 58 / .2) 46%, rgb(52 53 58 / 0) 58%),
+      linear-gradient(to top, rgb(46 47 52 / .7) 0%, transparent 28%); }
+  .hero__copy { position: absolute; z-index: 3; left: var(--v-gutter); top: clamp(6.5rem, 18vh, 11rem); max-width: min(40rem, 88vw); color: #fff; text-shadow: 0 2px 18px rgb(0 0 0 / .55), 0 1px 3px rgb(0 0 0 / .45); }
+  .hero__copy .v-display { font-size: var(--v-t-3xl); max-width: 12ch; }
+  .hero__copy .v-lede { margin-top: var(--v-5); max-width: 34ch; color: #eceef2; }
+  .hero__cta { position: absolute; z-index: 3; left: var(--v-gutter); bottom: clamp(2rem, 8vh, 4.5rem); }
+  .hero__cta .v-btn { padding: 1.1em 2em; font-size: var(--v-t-base); }
+  /* малиновый кружок с подарком: одно движение при загрузке – выкатывается и встаёт с лёгким наклоном */
+  .hero__gift { position: absolute; z-index: 3; right: 17vw; top: clamp(2rem, 4vh, 3.25rem);
+    width: clamp(10rem, 15vw, 14rem); aspect-ratio: 1; border-radius: 50%; display: grid; place-content: center; text-align: center; gap: .15em;
+    background: var(--magenta); color: #fff; box-shadow: 0 24px 60px rgb(226 0 122 / .35);
+    transform: rotate(-8deg); animation: gift-in .9s var(--v-ease-out) .5s both; }
+  .hero__gift b { font-family: var(--v-font-display); font-weight: 600; font-size: clamp(1.25rem, 1.9vw, 1.85rem); line-height: 1.02; letter-spacing: -0.01em; }
+  .hero__gift span { font-weight: 600; font-size: clamp(1.05rem, 1.45vw, 1.4rem); line-height: 1.2; }
+  @keyframes gift-in { from { opacity: 0; transform: rotate(-40deg) scale(.4); } to { opacity: 1; transform: rotate(-8deg) scale(1); } }
+  @media (max-height: 820px) and (min-width: 761px) {
+    .hero__copy { top: 5.5rem; }
+    .hero__copy .v-display { font-size: var(--v-t-2xl); }
+  }
+  @media (max-width: 760px) {
+    .v-page .hero__img { top: auto; bottom: 0; height: 58%; object-position: 40% 50%;
+      -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 22%); mask-image: linear-gradient(to bottom, transparent 0%, #000 22%); }
+    .hero__veil { background: linear-gradient(to bottom, rgb(63 64 69 / .96) 0%, rgb(63 64 69 / .8) 42%, rgb(63 64 69 / .1) 70%, rgb(46 47 52 / .45) 100%); }
+    .hero__copy { top: clamp(5.25rem, 12vh, 7rem); }
+    .hero__copy .v-display { font-size: var(--v-t-2xl); }
+    .hero__copy .v-lede { margin-top: var(--v-4); }
+    .hero__gift { width: 6.75rem; top: 5.6rem; right: .75rem; }
+    .hero__gift b { font-size: .95rem; } .hero__gift span { font-size: .78rem; }
+  }
+  @media (prefers-reduced-motion: reduce) { .hero__gift { animation: none; } }
+
+  /* ---- 2. подбор взглядом: пять кухонь, фильтр по стилю и материалу ---- */
+  .stili__head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--v-4) var(--v-9); align-items: end; }
+  .stili__head .v-body { color: var(--v-ink-soft); max-width: 46ch; }
+  .filt { margin: var(--v-7) 0 var(--v-6); display: grid; gap: var(--v-3); }
+  .filt__row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--v-2); }
+  .filt__name { min-width: 9.5rem; font-size: var(--v-t-sm); font-weight: 600; color: var(--v-ink-soft); }
+  .chip { min-height: 44px; padding: 0 1.15em; border-radius: 999px; font: 600 var(--v-t-sm) / 1 var(--v-font-text); color: var(--v-ink);
+    background: #fff; box-shadow: inset 0 0 0 1px rgb(38 39 44 / .16); cursor: pointer;
+    transition: background-color .18s var(--v-ease-out), color .18s var(--v-ease-out), box-shadow .18s var(--v-ease-out); }
+  @media (hover: hover) and (pointer: fine) { .chip:hover { box-shadow: inset 0 0 0 1.5px var(--magenta); } }
+  .chip.is-on { background: var(--magenta); color: #fff; box-shadow: none; }
+  .filt__count { margin-top: var(--v-2); font-size: var(--v-t-sm); color: var(--v-ink-soft); }
+  .filt__count b { color: var(--magenta); font-weight: 600; }
+  .look { display: grid; grid-template-columns: 1.05fr 1fr 1fr; gap: var(--v-7) var(--v-5); }
+  .look__item { transition: opacity .32s var(--v-ease-out), filter .32s var(--v-ease-out); }
+  .look__item--tall { grid-row: span 2; }
+  .look__item figure { height: 100%; display: flex; flex-direction: column; gap: var(--v-4); }
+  .look__ph { position: relative; overflow: hidden; border-radius: var(--v-radius); aspect-ratio: 3 / 2; background: #e4e4e7; }
+  .look__item--tall .look__ph { aspect-ratio: auto; flex: 1; min-height: 22rem; }
+  .v-page .look__ph img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .6s var(--v-ease-out); }
+  @media (hover: hover) and (pointer: fine) { .look__item:hover .look__ph img { transform: scale(1.035); } }
+  .look figcaption { display: grid; grid-template-columns: auto 1fr; gap: .2em var(--v-3); align-items: baseline; }
+  .look__no { grid-row: span 2; font-family: var(--v-font-display); font-weight: 600; font-size: var(--v-t-lg); color: var(--magenta); line-height: 1; }
+  .look h3 { font-family: var(--v-font-display); font-weight: 600; font-size: var(--v-t-lg); line-height: 1.15; letter-spacing: -0.01em; }
+  .look p { color: var(--v-ink-soft); font-size: var(--v-t-sm); max-width: 40ch; }
+  .look__item.is-off { opacity: .28; filter: grayscale(1); }
+  .stili__end { margin-top: var(--v-8); display: flex; flex-wrap: wrap; align-items: center; gap: var(--v-4) var(--v-6); }
+  .stili__end p { color: var(--v-ink-soft); max-width: 44ch; }
+  @media (max-width: 1000px) {
+    .stili__head { grid-template-columns: 1fr; }
+    .look { grid-template-columns: 1fr 1fr; }
+    .look__item--tall { grid-row: auto; grid-column: 1 / -1; }
+    .look__item--tall .look__ph { aspect-ratio: 16 / 10; flex: none; min-height: 0; }
+    .v-page .look__item--tall .look__ph img { object-position: 50% 62%; }
+  }
+  @media (max-width: 760px) {
+    .filt { margin: var(--v-6) 0 var(--v-5); }
+    .filt__name { min-width: 0; width: 100%; }
+    .look { grid-template-columns: 1fr; gap: var(--v-6); }
+    .look__item--tall .look__ph { aspect-ratio: 4 / 5; }
+    .stili__end { margin-top: var(--v-7); }
+  }
+  @media (prefers-reduced-motion: reduce) { .look__item, .look__ph img { transition: none; } }
+
+  /* ---- 3. конфигуратор: одна кухня с островом, восемь фасадов -------------
+     текст и образцы лежат на тёмных стеклянных плашках – читаются на любом цвете */
+  .conf { position: absolute; inset: 0; background: #2b2c31; }
+  .v-page .conf__img { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; object-fit: cover; object-position: 50% 60%; will-change: opacity; }
+  .v-page .conf__img + .conf__img { opacity: 0; }
+  .glass { background: rgb(30 32 38 / .74); -webkit-backdrop-filter: blur(14px) saturate(1.2); backdrop-filter: blur(14px) saturate(1.2);
+    border-radius: 22px; box-shadow: 0 20px 50px rgb(0 0 0 / .28), inset 0 1px 0 rgb(255 255 255 / .08); }
+  /* плашка лежит внизу слева, на полу: фасады над ней остаются открытыми */
+  .conf__panel { position: absolute; z-index: 3; left: var(--v-gutter); bottom: clamp(1.25rem, 4vh, 2.5rem); width: min(30rem, calc(100% - 2 * var(--v-gutter)));
+    padding: clamp(1.1rem, 2vw, 1.75rem); }
+  .conf__panel.glass { background: rgb(28 30 36 / .28); -webkit-backdrop-filter: blur(7px); backdrop-filter: blur(7px); box-shadow: inset 0 0 0 1px rgb(255 255 255 / .18);
+    text-shadow: 0 1px 3px rgb(0 0 0 / .6), 0 0 16px rgb(0 0 0 / .45); }
+  .conf__panel .v-display { margin-bottom: var(--v-2); font-size: var(--v-t-xl); }
+  .conf__panel .conf__rep h3 { font-size: var(--v-t-lg); }
+  .conf__panel .conf__rep { min-height: 8.75rem; }
+  .conf__count { font-size: var(--v-t-sm); color: var(--v-ink-soft); margin-bottom: var(--v-5); }
+  .conf__count b { color: var(--v-accent); font-weight: 600; }
+  .conf__rep { position: relative; min-height: 10.5rem; }
+  .conf__rep > div { position: absolute; left: 0; top: 0; right: 0; }
+  .conf__rep h3 { font-family: var(--v-font-display); font-weight: 600; font-size: var(--v-t-xl); line-height: 1.1; letter-spacing: -0.01em; margin-bottom: var(--v-2); }
+  .conf__rep p { color: var(--v-ink-soft); font-size: var(--v-t-sm); max-width: 42ch; }
+  .conf__rep p b { color: var(--v-ink); font-weight: 600; }
+  .conf__rep .price { display: block; margin-top: var(--v-3); font-size: var(--v-t-sm); color: var(--v-ink); }
+  .conf__rep .price b { color: var(--v-accent); font-weight: 600; }
+  .sw { position: absolute; z-index: 3; right: var(--v-gutter); top: 50%; transform: translateY(-50%); display: grid; gap: .25rem; padding: var(--v-3) var(--v-4); }
+  .sw__btn { display: flex; align-items: center; justify-content: flex-end; gap: var(--v-3); padding: 0 0 0 var(--v-2); min-height: 44px; text-align: right; border-radius: 999px; }
+  .sw__btn span { font-size: var(--v-t-sm); font-weight: 600; color: #fff; opacity: .8; transition: opacity .18s var(--v-ease-out); text-shadow: none; padding: .3em .75em; border-radius: 999px; background: rgb(24 25 30 / .62); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+  .sw__btn.is-on span { background: var(--magenta); }
+  .sw__btn i { width: 2.25rem; height: 2.25rem; border-radius: 50%; flex: none; box-shadow: inset 0 0 0 1px rgb(255 255 255 / .35), 0 0 0 2px transparent, 0 4px 12px rgb(0 0 0 / .35);
+    transition: box-shadow .18s var(--v-ease-out), transform .18s var(--v-ease-out); }
+  .sw__btn.is-on span { opacity: 1; }
+  .sw__btn.is-on i { box-shadow: inset 0 0 0 1px rgb(255 255 255 / .35), 0 0 0 3px var(--magenta), 0 4px 12px rgb(0 0 0 / .35); transform: scale(1.1); }
+  @media (hover: hover) and (pointer: fine) { .sw__btn:hover span { opacity: 1; } .sw__btn:hover i { transform: scale(1.06); } }
+  .sw__btn--chern i { background: linear-gradient(135deg, #3a3b3f, #17181b); }
+  .sw__btn--siniy i { background: linear-gradient(135deg, #5f7ea3, #3d5675); }
+  .sw__btn--bezh i { background: linear-gradient(135deg, #e3d3b8, #bba483); }
+  .sw__btn--zel i { background: linear-gradient(135deg, #8b9668, #5f6a44); }
+  .sw__btn--sery i { background: linear-gradient(135deg, #d2d4d6, #a6a9ac); }
+  .sw__btn--bel-mat i { background: #ebe9e4; }
+  .sw__btn--bel-gl i { background: linear-gradient(135deg, #ffffff 0%, #e6e8eb 45%, #ffffff 52%, #dfe2e6 100%); }
+  .sw__btn--dub i { background: linear-gradient(135deg, #c9a46c, #8f6a3e); }
+  /* телефон: сверху короткий текст, посередине кухня, внизу одна строка кружков без подписей
+     (название выбранного цвета и так стоит в тексте сверху) */
+  @media (max-width: 760px) {
+    .v-page .conf__img { top: auto; height: 58%; object-position: 46% 60%; }
+    .conf__panel { top: 4.75rem; bottom: auto; padding: var(--v-3) var(--v-4); }
+    .conf__panel .v-display { font-size: var(--v-t-lg); margin-bottom: var(--v-2); }
+    .conf__count { display: none; }
+    .conf__panel .conf__rep { min-height: 8.25rem; }
+    .conf__panel .conf__rep h3 { font-size: 1.125rem; margin-bottom: .25rem; }
+    .conf__rep p, .conf__rep .price { font-size: .875rem; line-height: 1.45; }
+    .conf__rep .price { margin-top: var(--v-2); }
+    .sw { top: auto; bottom: var(--v-4); left: 50%; right: auto; transform: translateX(-50%); grid-auto-flow: column; grid-template-columns: none; gap: .35rem;
+      padding: .4rem .5rem; border-radius: 999px; background: rgb(24 25 30 / .5); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+    .sw__btn { padding: 0; min-height: 44px; min-width: 36px; justify-content: center; }
+    .sw__btn i { width: 2rem; height: 2rem; }
+    .sw__btn span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; padding: 0; }
+  }
+  @media (max-width: 760px) and (max-height: 700px) {
+    .conf__panel .conf__rep p { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .conf__panel .conf__rep { min-height: 6.75rem; }
+  }
+
+  /* ---- 4. сколько стоит: белая карточка поверх тёплой кухни ------------ */
+  .ceny { position: relative; isolation: isolate; padding-block: clamp(5rem, 16vh, 10rem); }
+  .ceny__bg { position: absolute; inset: 0; z-index: -1; }
+  .ceny__stick { position: sticky; top: 0; height: 100svh; overflow: hidden; }
+  .v-page .ceny__stick img { width: 100%; height: 100%; object-fit: cover; object-position: 30% 50%; }
+  .ceny__panel { margin-left: auto; max-width: 42rem; padding: clamp(1.75rem, 4vw, 3.25rem); border-radius: 24px;
+    background: rgb(255 255 255 / .4); -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px);
+    box-shadow: 0 30px 80px rgb(38 39 44 / .16), inset 0 0 0 1px rgb(255 255 255 / .55);
+    --v-ink: #1d1e22; --v-ink-soft: #33343a; text-shadow: 0 0 14px rgb(255 255 255 / .7); }
+  .ceny__panel { background: none; -webkit-backdrop-filter: none; backdrop-filter: none; box-shadow: none; padding-inline: 0;
+    text-shadow: 0 0 10px rgb(255 255 255 / .9); }
+  .ceny__stick--light::after { content: ""; position: absolute; inset: 0;
+    background: linear-gradient(90deg, transparent 30%, rgb(255 255 255 / .55) 50%, rgb(255 255 255 / .8) 64%, rgb(255 255 255 / .84) 100%); }
+  .ceny__panel .v-body { color: var(--v-ink-soft); margin-top: var(--v-4); }
+  .ceny__panel .price__rows li { border-color: rgb(29 30 34 / .22); }
+  .price__rows { margin-top: var(--v-6); }
+  .price__rows li { display: grid; grid-template-columns: 1fr auto; gap: var(--v-2) var(--v-6); padding: var(--v-5) 0; border-top: 1px solid var(--v-hair); align-items: start; }
+  .price__rows li:last-child { border-bottom: 1px solid var(--v-hair); }
+  .price__rows h3 { font-family: var(--v-font-display); font-weight: 600; font-size: var(--v-t-lg); line-height: 1.15; letter-spacing: -0.01em; }
+  .price__rows p { color: var(--v-ink-soft); font-size: var(--v-t-sm); max-width: 36ch; }
+  .price__rows .sum { grid-column: 2; grid-row: 1 / span 2; font-family: var(--v-font-display); font-weight: 600; font-size: var(--v-t-lg); line-height: 1.1; color: var(--magenta); text-align: right; white-space: nowrap; }
+  .price__rows .sum small { display: block; font-family: var(--v-font-text); font-weight: 500; font-size: var(--v-t-xs); color: var(--v-ink-soft); margin-top: .35em; }
+  .price__note { margin-top: var(--v-5); color: var(--v-ink-soft); font-size: var(--v-t-sm); max-width: 60ch; }
+  @media (max-width: 760px) {
+    .ceny { padding-block: 52svh var(--v-7); }
+    .v-page .ceny__stick img { object-position: 46% 50%; }
+    .price__rows li { grid-template-columns: 1fr; }
+    .price__rows .sum { grid-column: 1; grid-row: auto; text-align: left; white-space: normal; margin-top: var(--v-2); }
+  }
+
+  /* ---- 5. материалы ----------------------------------------------------- */
+  .mat { display: grid; grid-template-columns: 1fr 1.05fr; gap: var(--v-9); align-items: start; }
+  .mat__facts li { padding: var(--v-5) 0; border-top: 1px solid var(--v-hair); display: grid; gap: var(--v-2); }
+  .mat__facts li:last-child { border-bottom: 1px solid var(--v-hair); }
+  .mat__facts h3 { font-family: var(--v-font-display); font-weight: 600; font-size: var(--v-t-lg); line-height: 1.15; letter-spacing: -0.01em; }
+  .mat__facts p { color: var(--v-ink-soft); font-size: var(--v-t-sm); max-width: 46ch; }
+  .mat__figs { display: grid; grid-template-columns: 1fr 1fr; gap: var(--v-5); align-items: start; }
+  .mat__figs figure { position: relative; border-radius: var(--v-radius); overflow: hidden; aspect-ratio: 3 / 4; box-shadow: 0 18px 44px rgb(38 39 44 / .16); }
+  .mat__figs figure img { width: 100%; height: 100%; object-fit: cover; }
+  .mat__figs figure:nth-child(2) { margin-top: var(--v-9); }
+  .mat__figs figure:nth-child(3) { margin-top: calc(-1 * var(--v-8)); }
+  .mat__figs figcaption { position: absolute; left: var(--v-3); top: var(--v-3); padding: .35em .8em; border-radius: 999px; background: rgb(255 255 255 / .92); font-size: var(--v-t-xs); font-weight: 600; color: var(--v-ink); }
+  @media (max-width: 760px) {
+    .mat { grid-template-columns: 1fr; gap: var(--v-7); }
+    .mat__figs { gap: var(--v-4); }
+    .mat__figs figure:nth-child(2) { margin-top: var(--v-7); }
+    .mat__figs figure:nth-child(3) { margin-top: calc(-1 * var(--v-6)); }
+  }
+
+  /* ---- 6. опыт: синяя сцена, шесть промахов раскрывающимися строками ---- */
+  .exp { display: grid; grid-template-columns: 1fr 1.3fr; gap: var(--v-7) var(--v-9); align-items: start; }
+  .exp__head .v-display { max-width: 14ch; }
+  .exp__intro .v-body { color: var(--v-ink-soft); }
+  .exp__list { grid-column: 1 / -1; }
+  .exp__row { border-top: 1px solid var(--v-hair); }
+  .exp__row:last-child { border-bottom: 1px solid var(--v-hair); }
+  .exp__row summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 1fr auto; gap: var(--v-6); align-items: center; padding: var(--v-5) 0; min-height: 44px; }
+  .exp__row summary::-webkit-details-marker { display: none; }
+  .exp__row summary:focus-visible { outline: 3px solid var(--v-accent); outline-offset: -3px; }
+  .exp__q { font-family: var(--v-font-display); font-weight: 600; font-size: var(--v-t-lg); line-height: 1.15; letter-spacing: -0.01em; max-width: 34ch; text-wrap: balance; }
+  .exp__plus { position: relative; width: 2.25rem; height: 2.25rem; border-radius: 50%; flex: none; box-shadow: inset 0 0 0 1px var(--v-hair-strong); transition: transform .24s var(--v-ease-out), background-color .18s var(--v-ease-out); }
+  .exp__plus::before, .exp__plus::after { content: ""; position: absolute; left: 50%; top: 50%; width: 14px; height: 2px; background: var(--v-ink); transform: translate(-50%, -50%); }
+  .exp__plus::after { transform: translate(-50%, -50%) rotate(90deg); }
+  .exp__row[open] .exp__plus { transform: rotate(45deg); background: var(--magenta); box-shadow: none; }
+  @media (hover: hover) and (pointer: fine) { .exp__row summary:hover .exp__plus { transform: scale(1.06); } .exp__row[open] summary:hover .exp__plus { transform: rotate(45deg) scale(1.06); } }
+  .exp__a { display: grid; grid-template-columns: 11rem 1fr; gap: var(--v-4) var(--v-6); padding: 0 0 var(--v-6); max-width: 64rem; animation: exp-in .32s var(--v-ease-out) both; }
+  .exp__how { color: var(--v-accent); padding-top: .2em; }
+  .exp__a p { color: var(--v-ink-soft); font-size: var(--v-t-sm); max-width: 58ch; text-wrap: pretty; }
+  @keyframes exp-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  .exp__end { grid-column: 2; margin-top: var(--v-2); font-family: var(--v-font-display); font-weight: 500; font-style: italic; font-size: var(--v-t-xl); line-height: 1.25; letter-spacing: -0.01em; max-width: 26ch; text-wrap: pretty; }
+  @media (max-width: 1000px) { .exp__a { grid-template-columns: 1fr; gap: var(--v-2); } .exp__how { padding-top: 0; } }
+  @media (max-width: 760px) {
+    .exp { grid-template-columns: 1fr; gap: var(--v-6); }
+    .exp__head .v-display { max-width: none; }
+    .exp__row summary { gap: var(--v-4); padding: var(--v-4) 0; }
+    .exp__q { font-size: var(--v-t-base); }
+    .exp__a { padding-bottom: var(--v-5); }
+    .exp__end { grid-column: 1; font-size: var(--v-t-lg); }
+  }
+  @media (prefers-reduced-motion: reduce) { .exp__a { animation-duration: .01s; } .exp__plus { transition: none; } }
+
+  /* опыт на фоне светлой кухни: фото стоит на месте, текст едет поверх белой дымки */
+  .photo-bg { position: absolute; inset: 0; z-index: -1; }
+  .photo-bg__stick { position: sticky; top: 0; height: 100svh; overflow: hidden; }
+  .v-page .photo-bg__stick img { width: 100%; height: 100%; object-fit: cover; }
+  .exp-sec { isolation: isolate; }
+  .exp-sec .photo-bg__stick img { object-position: 50% 60%; }
+  .exp-sec .photo-bg__stick::after { content: ""; position: absolute; inset: 0;
+    background: linear-gradient(90deg, rgb(255 255 255 / .82) 0%, rgb(255 255 255 / .64) 55%, rgb(255 255 255 / .34) 100%); }
+  .exp-sec { --v-ink: #1d1e22; --v-ink-soft: #2f3036; }
+  .exp-sec .photo-bg__stick::after { background: rgb(255 255 255 / .52); }
+  .exp-sec .exp { text-shadow: 0 0 10px rgb(255 255 255 / .9); }
+  .exp-sec .exp__row { border-color: rgb(29 30 34 / .2); }
+
+  /* ---- 7. как заказать: кольцо из всех кухонь крутится над пятью шагами - */
+  .kak { overflow: hidden; }
+  .kak__head { text-align: center; display: grid; justify-items: center; gap: var(--v-4); }
+  .kak__head .v-body { color: var(--v-ink-soft); max-width: 52ch; }
+  .kak__head .v-body b { color: var(--v-ink); font-weight: 600; }
+  .ring-stage { --cw: clamp(96px, 12.5vw, 196px); --n: 14; --r: calc(var(--cw) * 2.62);
+    position: relative; height: calc(var(--cw) * 3.05); margin: var(--v-5) calc(-1 * var(--v-gutter)) var(--v-6); perspective: 1500px; perspective-origin: 50% 30%; }
+  .ring { position: absolute; left: 50%; top: 44%; transform-style: preserve-3d; transform: rotateX(-11deg) rotateZ(-3deg); }
+  .ring__spin { transform-style: preserve-3d; animation: ring-spin 52s linear infinite; }
+  .ring__card { position: absolute; left: calc(var(--cw) / -2); top: calc(var(--cw) * -.625); width: var(--cw); aspect-ratio: 4 / 5; margin: 0;
+    transform: rotateY(calc(var(--i) * 360deg / var(--n))) translateZ(var(--r)); border-radius: 10px; overflow: hidden;
+    box-shadow: 0 14px 30px rgb(38 39 44 / .22); background: #ddd; }
+  .v-page .ring__card img { width: 100%; height: 100%; object-fit: cover; }
+  .ring-stage.is-paused .ring__spin { animation-play-state: paused; }
+  @keyframes ring-spin { to { transform: rotateY(-360deg); } }
+  .kak__steps { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--v-5); list-style: none; padding: 0; position: relative; z-index: 1; }
+  .kak__steps li { padding-top: var(--v-4); border-top: 2px solid var(--magenta); }
+  .kak__steps .num { display: grid; place-items: center; width: 2.5rem; height: 2.5rem; border-radius: 50%; background: var(--magenta); color: #fff;
+    font-family: var(--v-font-display); font-weight: 600; font-size: var(--v-t-base); line-height: 1; margin-bottom: var(--v-3); }
+  .kak__steps h3 { font-family: var(--v-font-display); font-weight: 600; font-size: var(--v-t-lg); line-height: 1.15; letter-spacing: -0.01em; margin-bottom: var(--v-2); }
+  .kak__steps p { color: var(--v-ink-soft); font-size: var(--v-t-sm); }
+  .kak__steps p b { color: var(--v-ink); font-weight: 600; }
+  @media (max-width: 1100px) { .kak__steps { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--v-6) var(--v-5); } }
+  @media (max-width: 760px) {
+    .ring-stage { --cw: 92px; height: 15rem; margin-top: var(--v-5); }
+    .kak__steps { grid-template-columns: 1fr; gap: var(--v-5); }
+    .kak__steps li { display: grid; grid-template-columns: 3.25rem 1fr; gap: 0 var(--v-3); }
+    .kak__steps .num { grid-row: span 2; margin: 0; }
+  }
+  @media (prefers-reduced-motion: reduce) { .ring__spin { animation: none; transform: rotateY(-12deg); } }
+
+  /* ---- 8. финал: тёмная кухня из ореха, белый текст на тёплой дымке ----- */
+  .close { position: relative; isolation: isolate; height: 100%; display: grid; grid-template-rows: 1fr auto; padding: 0 var(--v-gutter); }
+  .close__bg { position: absolute; inset: 0; z-index: -1; }
+  .v-page .close__bg img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 55%; filter: brightness(1.35) saturate(1.08) contrast(.96); }
+  .close__bg::after { content: ""; position: absolute; inset: 0;
+    background: radial-gradient(40rem 22rem at 50% 42%, rgb(22 18 15 / .55) 0%, rgb(22 18 15 / .32) 55%, rgb(22 18 15 / 0) 90%),
+                linear-gradient(to top, rgb(22 18 15 / .7) 0%, transparent 18%); }
+  .close__inner { text-shadow: 0 2px 16px rgb(0 0 0 / .6), 0 1px 3px rgb(0 0 0 / .5); }
+  .close__inner { align-self: center; text-align: center; display: flex; flex-direction: column; align-items: center; padding-top: var(--v-9); }
+  .close__inner .v-display { max-width: 18ch; text-shadow: 0 2px 24px rgb(0 0 0 / .45); }
+  .close__inner .v-lede { margin: var(--v-5) auto 0; max-width: 40ch; color: var(--v-ink-soft); }
+  .close__cta { margin-top: var(--v-7); }
+  .close__hint { margin-top: var(--v-3); color: var(--v-ink-soft); font-size: var(--v-t-sm); }
+  .close__meta { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0 var(--v-7); margin-top: var(--v-6); color: var(--v-ink-soft); font-size: var(--v-t-sm); }
+  .close__meta a { color: var(--v-ink); font-weight: 600; }
+  .close__meta b { color: var(--v-ink); font-weight: 600; }
+  .foot { display: flex; justify-content: space-between; gap: var(--v-2) var(--v-4); padding: var(--v-5) 0; border-top: 1px solid rgb(255 255 255 / .18); font-size: var(--v-t-xs); color: var(--v-ink-soft); flex-wrap: wrap; }
+  @media (max-width: 760px) {
+    .close__bg::after { background: linear-gradient(to bottom, rgb(22 18 15 / .62) 0%, rgb(22 18 15 / .5) 55%, rgb(22 18 15 / .35) 80%, rgb(22 18 15 / .7) 100%); }
+    .close__inner { padding-top: var(--v-7); }
+    .close__inner .v-lede { max-width: 32ch; margin-top: var(--v-4); }
+    .close__cta { margin-top: var(--v-5); }
+    .close__hint { margin-top: var(--v-2); }
+    .close__meta { flex-direction: column; gap: 0; margin-top: var(--v-3); }
+    .foot { padding: var(--v-4) 0; }
+  }
+</style>
+</head>
+<body>
+<div class="v-page">
+  <span data-v-progress></span>
+  <div class="v-grain" aria-hidden="true"></div>
+
+  <header class="bar" id="bar">
+    <a class="bar__mark" href="#top"><i aria-hidden="true"></i>Мастерская «Фасад»</a>
+  </header>
+
+  <main id="top">
+
+    <!-- 1 · УЗНАВАНИЕ: синяя кухня, поверх неё замерщик проводит размерные линии -->
+    <section class="hero is-dark" data-v-act="pin" data-v-span="2.0" data-v-drift="#3f4045" aria-label="Кухни на заказ по вашим размерам">
+      <div data-v-stage>
+        <div class="v-layer hero__back" data-v-parallax="-0.4">
+          <img class="hero__img" src="assets/bg-hero-2.webp" alt="" width="1536" height="1024" fetchpriority="high">
+        </div>
+        <div class="hero__veil" aria-hidden="true"></div>
+
+        <div class="hero__copy">
+          <h1 class="v-display v-display--xl" data-v-cue="0 0.8 0" data-v-kinetic="words" data-hero-cue>Кухни на заказ в Самаре – цена до замера</h1>
+          <div data-v-cue="0 0.8 0" data-v-rise="0" data-hero-cue>
+            <p class="v-lede">Присылаете размеры, за день даём предварительный расчёт. Фасады привозим на замер и показываем вживую, срок изготовления пишем в договоре.</p>
+          </div>
+        </div>
+
+        <p class="hero__gift" data-v-cue="0 0.8 0" data-hero-cue><b>Доставка и&nbsp;сборка</b><span>в подарок</span></p>
+
+        <div class="hero__cta" data-v-cue="0 0.8 0" data-hero-cue><a class="v-btn" href="#raschet">Рассчитать кухню</a></div>
+      </div>
+    </section>
+
+    <!-- 2 · ВЫБОР ГЛАЗАМИ: пять кухонь, фильтр по стилю и материалу фасада -->
+    <section class="v-section" data-v-act="flow" data-v-drift="#f3f3f4" id="stili" aria-label="Подберите кухню взглядом">
+      <div class="v-wrap">
+        <div class="stili__head" data-v-in data-v-in-self>
+          <h2 class="v-display v-display--lg">Подберите кухню взглядом</h2>
+          <p class="v-body">Пять направлений, в которых мы делаем кухни. Нажмите стиль или материал – подходящие останутся яркими. Понравилась какая-то – назовите её номер, когда пришлёте размеры.</p>
+        </div>
+
+        <div class="filt" role="group" aria-label="Фильтр кухонь">
+          <div class="filt__row">
+            <span class="filt__name">Стиль</span>
+            <button class="chip is-on" type="button" data-f="all" aria-pressed="true">Все</button>
+            <button class="chip" type="button" data-f="s-klassika" aria-pressed="false">Классика</button>
+            <button class="chip" type="button" data-f="s-neo" aria-pressed="false">Неоклассика</button>
+            <button class="chip" type="button" data-f="s-sovr" aria-pressed="false">Современный</button>
+          </div>
+          <div class="filt__row">
+            <span class="filt__name">Материал фасада</span>
+            <button class="chip" type="button" data-f="m-emal" aria-pressed="false">Эмаль</button>
+            <button class="chip" type="button" data-f="m-pvh" aria-pressed="false">Плёнка ПВХ</button>
+            <button class="chip" type="button" data-f="m-ldsp" aria-pressed="false">ЛДСП</button>
+          </div>
+          <p class="filt__count" aria-live="polite">Показаны все пять кухонь</p>
+        </div>
+
+        <ul class="look">
+          <li class="look__item look__item--tall" data-tags="s-neo m-emal">
+            <figure>
+              <div class="look__ph"><img src="assets/style-oliva.webp" alt="Кухня с оливковыми рамочными фасадами, латунными ручками и полками из ореха" width="1000" height="1500" loading="lazy" decoding="async"></div>
+              <figcaption><span class="look__no">№1</span><h3>Неоклассика в оливковом</h3><p>Рамочный МДФ в матовой эмали, латунные ручки-скобы, светлый кварц, полки из ореха</p></figcaption>
+            </figure>
+          </li>
+          <li class="look__item" data-tags="s-klassika m-emal">
+            <figure>
+              <div class="look__ph"><img src="assets/style-klassika.webp" alt="Классическая кухня цвета слоновой кости с пилястрами, витринами и островом" width="1536" height="1024" loading="lazy" decoding="async"></div>
+              <figcaption><span class="look__no">№2</span><h3>Классика с пилястрами</h3><p>МДФ в эмали цвета слоновой кости, фрезеровка, витрины, остров с тёмным кварцем</p></figcaption>
+            </figure>
+          </li>
+          <li class="look__item" data-tags="s-sovr m-emal">
+            <figure>
+              <div class="look__ph"><img src="assets/style-hvoya.webp" alt="Кухня с хвойно-зелёными фасадами и подсвеченными витринами для бокалов" width="1448" height="1086" loading="lazy" decoding="async"></div>
+              <figcaption><span class="look__no">№3</span><h3>Хвойный с подсветкой</h3><p>Матовая эмаль, фрезеровка «рейка», витрины для бокалов со светом внутри</p></figcaption>
+            </figure>
+          </li>
+          <li class="look__item" data-tags="s-neo m-pvh">
+            <figure>
+              <div class="look__ph"><img src="assets/style-svetlaya.webp" alt="Светлая кухня с рамочными фасадами, серо-голубым низом и мойкой у окна" width="1536" height="1024" loading="lazy" decoding="async"></div>
+              <figcaption><span class="look__no">№4</span><h3>Светлая неоклассика</h3><p>Рамочный МДФ в плёнке ПВХ: белый верх до потолка, серо-голубой низ, мойка у окна</p></figcaption>
+            </figure>
+          </li>
+          <li class="look__item" data-tags="s-sovr m-ldsp">
+            <figure>
+              <div class="look__ph"><img src="assets/style-grafit.webp" alt="Прямая кухня с чёрными фасадами под дерево и белой столешницей" width="1446" height="1087" loading="lazy" decoding="async"></div>
+              <figcaption><span class="look__no">№5</span><h3>Графит под дерево</h3><p>ЛДСП с рельефом древесины, ручки-рейлинги, белая столешница, прямая планировка</p></figcaption>
+            </figure>
+          </li>
+        </ul>
+
+        <div class="stili__end" data-v-in data-v-in-self>
+          <p>Цвет, ручки и столешницу меняем под ваш вкус: стиль – это отправная точка, а не готовый шаблон.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 · ПОВОРОТ: одна кухня, восемь фасадов – листаются прокруткой -->
+    <section class="is-dark" data-v-act="pin" data-v-span="4.2" data-v-drift="#2b2c31" id="fasady" aria-label="Конфигуратор фасадов">
+      <div data-v-stage>
+        <div class="conf" aria-hidden="true">
+          <img class="conf__img" src="assets/conf-chern.webp" alt="" width="1536" height="1024" loading="lazy">
+          <img class="conf__img" src="assets/conf-siniy.webp" alt="" width="1536" height="1024" loading="lazy">
+          <img class="conf__img" src="assets/conf-bezh.webp" alt="" width="1536" height="1024" loading="lazy">
+          <img class="conf__img" src="assets/conf-zel.webp" alt="" width="1536" height="1024" loading="lazy">
+          <img class="conf__img" src="assets/conf-sery.webp" alt="" width="1536" height="1024" loading="lazy">
+          <img class="conf__img" src="assets/conf-bel-mat.webp" alt="" width="1536" height="1024" loading="lazy">
+          <img class="conf__img" src="assets/conf-bel-gl.webp" alt="" width="1536" height="1024" loading="lazy">
+          <img class="conf__img" src="assets/conf-dub.webp" alt="" width="1536" height="1024" loading="lazy">
+        </div>
+
+        <div class="conf__panel glass">
+          <h2 class="v-display v-display--md">Одна кухня. Восемь фасадов.</h2>
+          <p class="conf__count">Листайте вниз – кухня перекрасится. Или нажмите на нужный цвет.</p>
+          <div class="conf__rep">
+            <div data-c="0">
+              <h3>Чёрный матовый</h3>
+              <p><b>Фасад:</b> МДФ в матовой эмали. Без ручек: открывается через встроенный профиль.</p>
+              <span class="price v-nums">Как на фото: цена за погонный метр – <b>уточнить</b></span>
+            </div>
+            <div data-c="1">
+              <h3>Синий</h3>
+              <p><b>Фасад:</b> МДФ в матовой эмали, глубокий приглушённый синий. Хорошо смотрится рядом с деревом и камнем.</p>
+              <span class="price v-nums">Как на фото: цена за погонный метр – <b>уточнить</b></span>
+            </div>
+            <div data-c="2">
+              <h3>Бежевый</h3>
+              <p><b>Фасад:</b> МДФ в эмали песочного оттенка, матовый. Тёплый цвет для светлой кухни-гостиной.</p>
+              <span class="price v-nums">Как на фото: цена за погонный метр – <b>уточнить</b></span>
+            </div>
+            <div data-c="3">
+              <h3>Оливковый зелёный</h3>
+              <p><b>Фасад:</b> МДФ в матовой эмали, оттенок подбираем по каталогу RAL вместе с вами.</p>
+              <span class="price v-nums">Как на фото: цена за погонный метр – <b>уточнить</b></span>
+            </div>
+            <div data-c="4">
+              <h3>Светло-серый матовый</h3>
+              <p><b>Фасад:</b> МДФ в суперматовой эмали: не бликует, отпечатков пальцев не видно.</p>
+              <span class="price v-nums">Как на фото: цена за погонный метр – <b>уточнить</b></span>
+            </div>
+            <div data-c="5">
+              <h3>Белый матовый</h3>
+              <p><b>Фасад:</b> МДФ в матовой эмали. Спокойный белый без блеска, кухня выглядит мягче.</p>
+              <span class="price v-nums">Как на фото: цена за погонный метр – <b>уточнить</b></span>
+            </div>
+            <div data-c="6">
+              <h3>Белый глянцевый</h3>
+              <p><b>Фасад:</b> МДФ в глянцевой эмали. Отражает свет из окна, и небольшая кухня кажется просторнее.</p>
+              <span class="price v-nums">Как на фото: цена за погонный метр – <b>уточнить</b></span>
+            </div>
+            <div data-c="7">
+              <h3>Дуб натуральный</h3>
+              <p><b>Фасад:</b> шпон дуба на МДФ, масло-воск. Рисунок дерева настоящий, не плёнка.</p>
+              <span class="price v-nums">Как на фото: цена за погонный метр – <b>уточнить</b></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="sw" role="group" aria-label="Цвет фасада">
+          <button class="sw__btn sw__btn--chern is-on" type="button" aria-pressed="true"><span>Чёрный</span><i aria-hidden="true"></i></button>
+          <button class="sw__btn sw__btn--siniy" type="button" aria-pressed="false"><span>Синий</span><i aria-hidden="true"></i></button>
+          <button class="sw__btn sw__btn--bezh" type="button" aria-pressed="false"><span>Бежевый</span><i aria-hidden="true"></i></button>
+          <button class="sw__btn sw__btn--zel" type="button" aria-pressed="false"><span>Зелёный</span><i aria-hidden="true"></i></button>
+          <button class="sw__btn sw__btn--sery" type="button" aria-pressed="false"><span>Светло-серый</span><i aria-hidden="true"></i></button>
+          <button class="sw__btn sw__btn--bel-mat" type="button" aria-pressed="false"><span>Белый мат</span><i aria-hidden="true"></i></button>
+          <button class="sw__btn sw__btn--bel-gl" type="button" aria-pressed="false"><span>Белый глянец</span><i aria-hidden="true"></i></button>
+          <button class="sw__btn sw__btn--dub" type="button" aria-pressed="false"><span>Дуб</span><i aria-hidden="true"></i></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 · ЦЕНА: белая карточка поверх тёплой кухни -->
+    <section class="ceny" data-v-act="flow" data-v-drift="#f3f3f4" id="ceny" aria-label="Сколько стоит">
+      <div class="ceny__bg" aria-hidden="true"><div class="ceny__stick ceny__stick--light"><img src="assets/bg-ceny.webp" alt="" width="1536" height="1024" loading="lazy" decoding="async"></div></div>
+      <div class="v-wrap">
+        <div class="ceny__panel" data-v-in data-v-in-self>
+          <h2 class="v-display v-display--lg">Сколько стоит</h2>
+          <p class="v-body">Точную смету считаем после замера, а прицениться можно сейчас. В цену входят корпус, фасады, столешница, фурнитура с доводчиками и монтаж. Техника и мойка отдельно.</p>
+          <ul class="price__rows">
+            <li>
+              <h3>Кухня прямая 3 м</h3>
+              <p>Фасады МДФ в эмали, столешница кварц, доводчики на всех дверцах и ящиках. Дуб в шпоне и угловые кухни считаем по размерам.</p>
+              <span class="sum v-nums">уточнить<small>за кухню целиком</small></span>
+            </li>
+            <li>
+              <h3>Шкаф распашной или купе</h3>
+              <p>До потолка, с подсветкой и наполнением под ваши вещи. Фасады те же, что у кухонь: эмаль, шпон, зеркало.</p>
+              <span class="sum v-nums">уточнить<small>за погонный метр</small></span>
+            </li>
+            <li>
+              <h3>Гардеробная</h3>
+              <p>Открытая система или комната со своей дверью. Считаем по плану помещения за день.</p>
+              <span class="sum v-nums">уточнить<small>за проект</small></span>
+            </li>
+          </ul>
+          <p class="price__note">Предоплата при подписании договора, цена в договоре не меняется. Расчёт до замера предварительный: точную смету даём после замера вместе с 3D-проектом.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 · ДОКАЗАТЕЛЬСТВО: из чего сделано -->
+    <section class="v-section" data-v-act="flow" data-v-drift="#ffffff" id="materialy" aria-label="Материалы">
+      <div class="v-wrap mat">
+        <div class="v-stack" data-v-in data-v-stagger="60">
+          <h2 class="v-display v-display--lg">Из чего сделано</h2>
+          <p class="v-body v-soft">Три вещи, которые определяют, как кухня выглядит через пять лет: фасады, столешница и фурнитура. Образцы всего этого привозим на замер.</p>
+          <ul class="mat__facts">
+            <li><h3>Фасады: МДФ в эмали или шпон</h3><p>Эмаль красим в любой цвет по каталогам RAL и NCS, матовую или глянцевую. Шпон дуба и ясеня под маслом или лаком: рисунок дерева настоящий, а не плёнка.</p></li>
+            <li><h3>Столешницы: кварц или HPL</h3><p>Кварцевый агломерат не боится ножа и горячей кастрюли, стык шлифуем на месте до невидимого. HPL-пластик дешевле, декоров больше.</p></li>
+            <li><h3>Фурнитура с доводчиками, гарантия 24 месяца</h3><p>Петли и направляющие с доводчиками: дверцы и ящики закрываются мягко и без стука. Если что-то заскрипело или отвалилось в первые два года, меняем бесплатно.</p></li>
+          </ul>
+        </div>
+        <div class="mat__figs">
+          <figure data-v-reveal="up" data-v-reveal-at="0.12 0.42">
+            <img src="assets/facade.webp" alt="Кромка фасада из МДФ в эмали крупно" width="1200" height="1600" loading="lazy">
+            <figcaption>Фасад, кромка</figcaption>
+          </figure>
+          <figure data-v-reveal="left" data-v-reveal-at="0.2 0.5">
+            <img src="assets/quartz.webp" alt="Поверхность столешницы из кварцевого агломерата" width="1200" height="1600" loading="lazy">
+            <figcaption>Кварц</figcaption>
+          </figure>
+          <figure data-v-reveal="up" data-v-reveal-at="0.3 0.6">
+            <img src="assets/hinge.webp" alt="Петля с доводчиком внутри шкафа" width="1200" height="1600" loading="lazy">
+            <figcaption>Петля с доводчиком</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 · ОПЫТ: шесть промахов раскрывающимися строками, на фоне светлой кухни -->
+    <section class="v-section exp-sec" data-v-act="flow" data-v-drift="#f3f3f4" id="opyt" aria-label="Что мы знаем о кухнях">
+      <div class="photo-bg" aria-hidden="true"><div class="photo-bg__stick"><img src="assets/bg-final-belaya.webp" alt="" width="1254" height="1254" loading="lazy" decoding="async"></div></div>
+      <div class="v-wrap exp">
+        <div class="exp__head" data-v-in data-v-in-self>
+          <h2 class="v-display v-display--lg">Что мы знаем о кухнях</h2>
+        </div>
+        <div class="exp__intro" data-v-in data-v-stagger="80">
+          <p class="v-body">Многому нас научили чужие промахи. Приезжаешь на замер, а в старой кухне столешница состыкована посреди фартука, а цоколь под духовкой глухой, как сейф. Мы на этом собаку съели: шесть промахов ниже знаем в лицо и у себя не допускаем.</p>
+        </div>
+        <div class="exp__list" data-v-in data-v-stagger="70">
+          <details class="exp__row" open>
+            <summary><span class="exp__q">Столешница стыкуется на виду</span><i class="exp__plus" aria-hidden="true"></i></summary>
+            <div class="exp__a"><span class="v-label exp__how">Как делаем мы</span><p>Неопытный сборщик режет там, где удобно пилить, и шов оказывается посреди фартука. Мы уводим стык под мойку или в угол, а кварц шлифуем на месте, пока шов не перестанет читаться.</p></div>
+          </details>
+          <details class="exp__row">
+            <summary><span class="exp__q">Фасады не отрегулированы, зазоры гуляют</span><i class="exp__plus" aria-hidden="true"></i></summary>
+            <div class="exp__a"><span class="v-label exp__how">Как делаем мы</span><p>Навесил дверцы и уехал: через месяц одна щель три миллиметра, другая семь. Мы выставляем каждый фасад по трём осям уже после того, как кухня встала на место, и проверяем зазоры по всей линии.</p></div>
+          </details>
+          <details class="exp__row">
+            <summary><span class="exp__q">Замер на глаз, а потом «подпилим на месте»</span><i class="exp__plus" aria-hidden="true"></i></summary>
+            <div class="exp__a"><span class="v-label exp__how">Как делаем мы</span><p>Стены в новостройках кривые, трубы торчат не по плану. Если замер этого не учёл, кухню подгоняют ножовкой у вас на глазах. Мы снимаем дальномером стены, углы, выводы воды и вентиляции и закладываем всё это в проект.</p></div>
+          </details>
+          <details class="exp__row">
+            <summary><span class="exp__q">Цоколь глухой, духовке и посудомойке нечем дышать</span><i class="exp__plus" aria-hidden="true"></i></summary>
+            <div class="exp__a"><span class="v-label exp__how">Как делаем мы</span><p>Технике нужен воздух: без вентиляции духовка греет соседние фасады, а посудомойка копит влагу в корпусе. Ставим вентиляционные решётки и оставляем зазоры там, где стоит техника, а не там, где красивее.</p></div>
+          </details>
+          <details class="exp__row">
+            <summary><span class="exp__q">Вытяжка не по оси плиты, розетки не там</span><i class="exp__plus" aria-hidden="true"></i></summary>
+            <div class="exp__a"><span class="v-label exp__how">Как делаем мы</span><p>Вытяжка сдвинута на полшкафа, а посудомойка живёт на удлинителе. Мы на замере расписываем, где встанет каждая техника, и отдаём схему розеток: если стены ещё открыты, электрик успеет, если нет, прячем провод в цоколь и шкаф, а не поверх фартука.</p></div>
+          </details>
+          <details class="exp__row">
+            <summary><span class="exp__q">Подсветка проводом наружу</span><i class="exp__plus" aria-hidden="true"></i></summary>
+            <div class="exp__a"><span class="v-label exp__how">Как делаем мы</span><p>Лента приклеена к дну шкафа, блок питания болтается на фартуке. Мы фрезеруем профиль в дно верхних шкафов, блок прячем внутрь модуля, выключатель ставим туда, куда тянется рука, когда заходишь на кухню.</p></div>
+          </details>
+        </div>
+        <p class="exp__end" data-v-in data-v-in-self>Хорошая кухня служит 10–15 лет. Нам этого мало: она должна каждый день радовать глаз, а ваш вкус – новыми блюдами. Иначе зачем всё это.</p>
+      </div>
+    </section>
+
+    <!-- 7 · ПОРЯДОК: как заказать – кольцо из всех кухонь и пять шагов -->
+    <section class="v-section kak" data-v-act="flow" data-v-drift="#f3f3f4" id="kak" aria-label="Как заказать">
+      <div class="v-wrap">
+        <div class="kak__head" data-v-in data-v-in-self>
+          <h2 class="v-display v-display--lg">Как заказать</h2>
+          <p class="v-body">Пять шагов от первого сообщения до собранной кухни. <b>Ориентир по цене</b> в день обращения, <b>точная смета</b> после замера, <b>дата монтажа</b> в договоре.</p>
+        </div>
+        <div class="ring-stage" aria-hidden="true">
+          <div class="ring"><div class="ring__spin">
+            <figure class="ring__card" style="--i:0"><img src="assets/ring-01.webp" alt="" width="360" height="450" loading="lazy" decoding="async"></figure>
+            <figure class="ring__card" style="--i:1"><img src="assets/ring-02.webp" alt="" width="360" height="450" loading="lazy" decoding="async"></figure>
+            <figure class="ring__card" style="--i:2"><img src="assets/ring-03.webp" alt="" width="360" height="450" loading="lazy" decoding="async"></figure>
+            <figure class="ring__card" style="--i:3"><img src="assets/ring-04.webp" alt="" width="360" height="450" loading="lazy" decoding="async"></figure>
+            <figure class="ring__card" style="--i:4"><img src="assets/ring-05.webp" alt="" width="360" height="450" loading="lazy" decoding="async"></figure>
+            <figure class="ring__card" style="--i:5"><img src="assets/ring-06.webp" alt="" width="360" height="450" loading="lazy" decoding="async"></figure>
+            <figure class="ring__card" style="--i:6"><img src="assets/ring-07.webp" alt="" width="360" height="450" loading="lazy" decoding="async"></figure>
+            <figure class="ring__card" style="--i:7"><img src="assets/ring-08.webp" alt="" width="360" height="450" loading="lazy" decoding="async"></figure>
+            <figure class="ring__card" style="--i:8"><img src="assets/ring-09.webp" alt="" width="360" height="450" loading="lazy" decoding="async"></figure>
+            <figure class="ring__card" style="--i:9"><img src="assets/ring-10.webp" alt="" width="360" height="450" loading="lazy" decoding="async"></figure>
+            <figure class="ring__card" style="--i:10"><img src="assets/ring-11.webp" alt="" width="360" height="450" loading="lazy" decoding="async"></figure>
+            <figure class="ring__card" style="--i:11"><img src="assets/ring-12.webp" alt="" width="360" height="450" loading="lazy" decoding="async"></figure>
+            <figure class="ring__card" style="--i:12"><img src="assets/ring-13.webp" alt="" width="360" height="450" loading="lazy" decoding="async"></figure>
+            <figure class="ring__card" style="--i:13"><img src="assets/ring-14.webp" alt="" width="360" height="450" loading="lazy" decoding="async"></figure>
+          </div></div>
+        </div>
+        <ol class="kak__steps" data-v-in data-v-stagger="90">
+          <li><span class="num">1</span><div><h3>Размеры и расчёт</h3><p>Присылаете план из ЖК, фото стены с рулеткой или просто длину и высоту. <b>За день</b> отвечаем предварительным расчётом и вариантами фасадов.</p></div></li>
+          <li><span class="num">2</span><div><h3>Замер</h3><p>Приезжаем с лазерным дальномером и образцами фасадов. Снимаем стены, окна, выводы воды, вентиляции и розеток.</p></div></li>
+          <li><span class="num">3</span><div><h3>Проект в 3D и смета</h3><p>После замера показываем проект с вашими фасадами и <b>точную смету</b> по нему. Меняем, пока не понравится.</p></div></li>
+          <li><span class="num">4</span><div><h3>Договор с датой</h3><p>В договоре <b>срок изготовления и дата монтажа</b>. Предоплата фиксирует цену: смета после подписания не растёт.</p></div></li>
+          <li><span class="num">5</span><div><h3>Изготовление и монтаж</h3><p>Делаем на своём производстве, каждый фасад сверяем с образцом. Собираем, подключаем мойку и технику, мусор увозим с собой.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 8 · ДЕЙСТВИЕ: расчёт, тёмная кухня из ореха -->
+    <section class="is-dark" data-v-act="pin" data-v-span="1.4" data-v-drift="#1d1916" id="raschet" aria-label="Рассчитать кухню">
+      <div data-v-stage>
+        <div class="close">
+          <div class="close__bg" aria-hidden="true"><img src="assets/bg-final-oreh.webp" alt="" width="1448" height="1086" loading="lazy" decoding="async"></div>
+          <div class="close__inner">
+            <h2 class="v-display v-display--lg" data-v-cue="0 2 0 0" data-v-kinetic="lines">Пришлите размеры, за день дадим расчёт</h2>
+            <p class="v-lede" data-v-cue="0 2 0 0">Фото стены с рулеткой, план из ЖК или просто длина и высота. Если понравилась кухня выше, напишите её номер. Ответим предварительным расчётом, а точную смету дадим после замера.</p>
+            <div class="close__cta" data-v-cue="0 2 0 0" data-v-rise="0">
+              <a class="v-btn" href="{{ссылка-расчёта}}" data-v-magnet="0.22">Рассчитать кухню</a>
+            </div>
+            <p class="close__hint" data-v-cue="0 2 0 0">Ответим в течение рабочего дня. Шкафы и гардеробные считаем так же.</p>
+            <div class="close__meta" data-v-cue="0 2 0 0">
+              <a class="tap" href="tel:{{телефон}}">{{телефон}}</a>
+              <span class="tap">Шоурум: <b>&nbsp;{{адрес}}</b>, Самара</span>
+              <span class="tap">Пн–Сб 10:00 – 20:00</span>
+            </div>
+          </div>
+          <footer class="foot">
+            <span>Мастерская «Фасад», Самара, {{реквизиты}}</span>
+            <span>Кухни, шкафы, гардеробные по вашим размерам</span>
+          </footer>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<script src="vibe.js"></script>
+<script>
+  (function () {
+    // На телефоне текст первого экрана не гаснет до конца сцены.
+    if (window.matchMedia('(max-width: 760px)').matches) {
+      document.querySelectorAll('[data-hero-cue]').forEach(function (el) { el.setAttribute('data-v-cue', '0 1 0 0'); });
+    }
+  })();
+
+  Vibe.mount(document.querySelector('.v-page'));
+
+  // Шапка: белая плашка, как только уехал первый экран.
+  (function () {
+    var bar = document.getElementById('bar'), on = null;
+    function check() { var s = window.scrollY > 80; if (s !== on) { on = s; bar.classList.toggle('is-scrolled', s); } }
+    window.addEventListener('scroll', check, { passive: true }); check();
+  })();
+
+  // Подбор взглядом: один фильтр за раз, неподходящие кухни бледнеют, но остаются на месте.
+  (function () {
+    var chips = document.querySelectorAll('#stili .chip');
+    var items = document.querySelectorAll('#stili .look__item');
+    var count = document.querySelector('#stili .filt__count');
+    var words = ['одна кухня', 'две кухни', 'три кухни', 'четыре кухни', 'пять кухонь'];
+    chips.forEach(function (chip) {
+      chip.addEventListener('click', function () {
+        var f = chip.getAttribute('data-f');
+        if (chip.classList.contains('is-on') && f !== 'all') f = 'all';
+        var hits = [];
+        items.forEach(function (it, i) {
+          var ok = f === 'all' || it.getAttribute('data-tags').split(' ').indexOf(f) > -1;
+          it.classList.toggle('is-off', !ok);
+          if (ok) hits.push('№' + (i + 1));
+        });
+        chips.forEach(function (c) { var on = c.getAttribute('data-f') === f; c.classList.toggle('is-on', on); c.setAttribute('aria-pressed', on); });
+        count.innerHTML = f === 'all' ? 'Показаны все пять кухонь'
+          : 'Подходят ' + words[hits.length - 1] + ': <b>' + hits.join(', ') + '</b>';
+      });
+    });
+  })();
+
+  // Кольцо кухонь крутится, только пока блок на экране.
+  (function () {
+    var st = document.querySelector(".ring-stage");
+    new IntersectionObserver(function (es) { st.classList.toggle("is-paused", !es[0].isIntersecting); }).observe(st);
+  })();
+
+  // Конфигуратор: восемь кадров одной кухни лежат стопкой, прозрачность ведётся от --v-p акта.
+  // На каждом цвете – плато, между ними мягкий кроссфейд; описание меняется вместе с кадром.
+  (function () {
+    var act = document.getElementById('fasady');
+    var imgs = act.querySelectorAll('.conf__img');
+    var reps = act.querySelectorAll('.conf__rep > div');
+    var sws = act.querySelectorAll('.sw__btn');
+    var N = imgs.length, live = false, lastF = -1, lastN = -1;
+    var RM = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function ss(t) { t = t < 0 ? 0 : t > 1 ? 1 : t; return t * t * (3 - 2 * t); }
+    function paint(f) {
+      for (var i = 1; i < N; i++) { var o = f - (i - 1); imgs[i].style.opacity = (o < 0 ? 0 : o > 1 ? 1 : o).toFixed(3); }
+      reps.forEach(function (r, i) { var d = Math.abs(f - i); var o = d < .3 ? 1 : d > .5 ? 0 : 1 - (d - .3) / .2; r.style.opacity = o.toFixed(3); r.style.transform = 'translateY(' + ((f - i) * -10).toFixed(1) + 'px)'; r.style.visibility = o > 0 ? 'visible' : 'hidden'; });
+      var n = Math.round(f);
+      if (n !== lastN) { lastN = n; sws.forEach(function (s, i) { s.classList.toggle('is-on', i === n); s.setAttribute('aria-pressed', i === n); }); }
+    }
+    function tick() {
+      var p = parseFloat(getComputedStyle(act).getPropertyValue('--v-p')) || 0;
+      var x = p * (N - 1), k = Math.min(Math.floor(x), N - 2), f = k + ss((x - k - 0.3) / 0.4);
+      if (f !== lastF) { lastF = f; paint(f); }
+      if (live) requestAnimationFrame(tick);
+    }
+    new IntersectionObserver(function (es) { live = es[0].isIntersecting; if (live) tick(); }).observe(act);
+    paint(0); tick();
+    sws.forEach(function (s, i) {
+      s.addEventListener('click', function () {
+        var top = act.getBoundingClientRect().top + window.scrollY;
+        var stop = (i + (i === 0 ? 0.02 : i === N - 1 ? -0.02 : 0)) / (N - 1);
+        window.scrollTo({ top: top + (act.offsetHeight - window.innerHeight) * stop, behavior: RM ? 'instant' : 'smooth' });
+      });
+    });
+  })();
+</script>
+</body>
+</html>
